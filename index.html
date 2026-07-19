@@ -12,7 +12,8 @@
         <div class="logo">
             <img src="images/images (6).jpeg" alt="Meraki Culinary Bar & Kitchen Logo">
         </div>
-        <nav class="navigation">
+        <div class="navigation">
+            <nav>
                 <ul class="nav-list">
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
@@ -22,13 +23,14 @@
                     <li><a href="#reserve">Reserve</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
-        </nav>
+            </nav>
+        </div>
     </header>
     <!-- Hero section -->
     <section id="home" class="hero">
+        <h1>Meraki Culinary Bar & Kitchen</h1>
         <div class="hero-content">
             <div>
-            <h1>Meraki Culinary Bar & Kitchen</h1>
             <p>Since 1960s. Wave International, Jamshedpur.</p>
             <a href="#reserve" class="btn">Reserve a Table</a>
             <a href="#menu" class="btn">View Menu</a>
@@ -41,9 +43,8 @@
             <img src="images/images (2).jpeg" alt="Hero Image">
         </div>
     </section>
-    <br><br>
     <!-- About section -->
-    <section> 
+    <section id="about">
         <h3>About Us</h3>
         <h2>Our Story- from our kitchen to your heart</h2>
         <div class="about">
@@ -60,31 +61,49 @@
              alt="About Meraki Culinary Bar & Kitchen">
         </div>
     </section>
-    <br><br>
     <!-- Menu section -->
     <section id="menu" class="menu">
         <h3>Our Menu</h3>
         <h2>Delightful Dishes to Savor</h2>
-            <button class="menu-list" onclick="kids()">Kid's Special
-            </button>
-            <button class="menu-list" onclick="veg()">Vegetarian Delights
-            </button>
-            <button class="menu-list" onclick="nonveg()">Non-Vegetarian Favorites
-            </button>   
-            <button class="menu-list" onclick="desserts()">Desserts & Beverages
-            </button>
-            <button class="menu-list" onclick="kids()">Kid's Special
-            </button>
-            <button class="menu-list" onclick="veg()">Vegetarian Delights
-            </button>
-            <button class="menu-list" onclick="nonveg()">Non-Vegetarian Favorites
-            </button>   
-            <button class="menu-list" onclick="desserts()">Desserts & Beverages
-            </button>
-            <button class="menu-list" onclick="kids()">Kid's Special
-            </button>
+            <div class="menu-list">
+                <div class="menu-card">
+                    <pre>Paneer Butter Masala — ₹250 
+                    </pre>
+                </div>
+                <div class="menu-card">
+                    <pre>Chicken Tikka — ₹370
+                    </pre>
+                </div>
+                <div class="menu-card">
+                    <pre>Butter Naan — ₹80
+                    </pre>
+                </div>
+                <div class="menu-card">
+                    <pre>Veg Pulao — ₹290
+                    </pre>
+                </div>
+                <div class="menu-card">
+                    <pre>Chicken Biryani — ₹380
+                    </pre>
+                </div>
+                <div class="menu-card">
+                    <pre>Lasagne — ₹250
+                    </pre>
+                </div>
+                <div class="menu-card">
+                    <pre>Mashroom Masala — ₹300
+                    </pre>
+                </div>
+                <div class="menu-card">
+                    <pre>Chicken Barbeque — ₹360
+                    </pre>
+                </div>
+                <div class="menu-card">
+                    <pre>Brownie with Ice-cream — ₹250
+                    </pre>
+                </div>
+            </div>
         </section>
-        <br><br>
         <!-- Gallery section -->
         <section id="gallery" class="gallery">
             <h3>Gallery</h3>
@@ -101,13 +120,12 @@
                 <img src="images/images.jpeg" alt="Gallery Image 6">
             </div>
         </section>
-        <br><br>
         <!-- Reviews section -->
         <section id="reviews" class="reviews">
             <h3>Voices From the Tables</h3>
             <h2>Stories of Satisfaction</h2>
             <div class="subtext">
-                <span>4.5★—Based on 1200+ reviews</span>
+                <span>4.5★ — Based on 1200+ reviews</span>
             </div>
             <div class="review-cards">
                 <div class="review-card">
@@ -130,17 +148,15 @@
                 </div>
             </div>
         </section>
-        <br><br>
         <!-- Reservation section -->
-        <section id="reserve" class="reservation">
-            <div>
+        <section id="reserve">
             <h2>Reserve Your Table</h2>
+            <div class="reservation">
             <p class="reservation-subtext">Come for a plate.<br>Stay for the stories.<br>
                 We hold your table for 15 minutes past the booking time. 
                 For groups of 8 or more, please give us a call so we can prepare 
                 the courtyard.
             </p>
-            </div>
             <form id="reservation-form">
                 <label for="name">Name:</label><br>
                 <input type="text" id="name" name="name" required><br>
@@ -156,8 +172,8 @@
                 <input type="number" id="guests" name="guests" min="1" required><br>
                 <button type="submit" class="formButton">Reserve Now</button>
             </form>
+            </div>
         </section>
-        <br><br>
         <!-- Contact section -->
         <section id="contact" class="contact">
             <h2>Find Us</h2>
